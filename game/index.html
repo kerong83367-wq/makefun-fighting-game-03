@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ember Clash — a two-player fighting game</title>
+<style>
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: #160a24;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: sans-serif;
+  }
+  #wrap {
+    text-align: center;
+  }
+  canvas {
+    width: min(96vw, 960px);
+    height: auto;
+    aspect-ratio: 16 / 9;
+    background: #2b1055;
+    border: 3px solid #ffb347;
+    border-radius: 8px;
+    box-shadow: 0 0 40px rgba(255, 122, 24, 0.35);
+    image-rendering: auto;
+  }
+  #help {
+    color: #cfe9ff;
+    font-size: 13px;
+    margin-top: 10px;
+    line-height: 1.6;
+  }
+  #help b { color: #ffd166; }
+</style>
+</head>
+<body>
+<div id="wrap">
+  <canvas id="game" width="960" height="540"></canvas>
+  <div id="help">
+    <b>EMBER (P1):</b> A / D move &middot; W jump &middot; S block &middot; F jab &middot; G kick &middot; H Ember Bolt &nbsp;&nbsp;
+    <b>RIME (P2):</b> &larr; / &rarr; move &middot; &uarr; jump &middot; &darr; block &middot; K jab &middot; L kick &middot; M Frost Shard<br>
+    Best of 3 rounds, 60 seconds each. Special moves cost 30 meter — meter builds when you land hits.
+  </div>
+</div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
